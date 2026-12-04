@@ -16,4 +16,4 @@
 - [Goffy Flappy Bird](https://scratch.mit.edu/projects/1387324851/) — Flappy bird but goffy. Space to fly.
 - [Pong](https://scratch.mit.edu/projects/1387311217)   
 - Neon Salvage (released)
-- working on open world racing game
+- open world racing (pre-released)
