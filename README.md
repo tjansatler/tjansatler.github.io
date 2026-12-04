@@ -18,3 +18,4 @@
 - Neon Salvage (released)
 - open world racing (pre-released)
 - Open Roads (released)
+- Zombie Survival (coming soon)
