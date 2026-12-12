@@ -3,7 +3,7 @@
 
 - 12 years old
 - From Slovenia
-- Running Arch Linux (1 year)
+- Running NixOs
 - Modded Wii U
 - Sideloaded Samsung Watch
 - Currently making a 2D top-down shooter in GDevelop
